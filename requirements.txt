@@ -1,0 +1,4 @@
+numpy==2.5.0
+opencv-python==4.13.0.92
+pillow==12.2.0
+pysimplegui==6.2
